@@ -1,6 +1,6 @@
 <h1 align="center">scalpel🗡</h1>
 
-  > Scalpel is a command line scanner that can deeply parse parameters in http requests to generate more accurate http messages based on poc. Currently, http passive proxy mode is supported for scanning. Users can customize POC, and we can also expose the POC repository on Github.
+  > Scalpel is a command line scanner that can deeply parse parameters in HTTP requests to generate more accurate http messages based on Poc. Currently, HTTP passive proxy mode is supported for scanning. Users can customize POC, and we can also expose the POC repository on Github.
   
 ![](https://github.com/StarCrossPortal/scalpel/blob/master/picture/demo.gif)
 
@@ -45,7 +45,7 @@ Scalpel supports depth parameter injection, which has a powerful data parsing an
 
 ![](https://github.com/StarCrossPortal/scalpel/blob/master/picture/%E5%8F%82%E6%95%B0%E8%A7%A3%E6%9E%90.png)
 
-To solve the problem in the process of HTTP application vulnerability Fuzz, the traditional "plaintext parameter transfer mode of Form form" gradually turns into "complex, nested-coded parameter transfer", which can not directly inject or replace the parameter content and can not go deep into the underlying vulnerability trigger point.
+To solve the problem in the process of HTTP application vulnerability Fuzz, the traditional "plaintext parameter transfer mode of form" gradually turns into "complex, nested-coded parameter transfer", which can not directly inject or replace the parameter content and can not go deep into the underlying vulnerability trigger point.
 
 
 # Quick to use
