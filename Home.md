@@ -1,9 +1,4 @@
 <h1 align="center">scalpel🗡</h1>
-
-  ![go](picture/label/go-blue.svg)
-  ![fuzz](picture/label/fuzz-blue.svg)
-  ![pentest](picture/label/pentest-blue.svg)
-  ![scanner](picture/label/scanner-blue.svg)
   
   > Scalpel is a command line scanner that can deeply parse parameters in http requests to generate more accurate http messages based on poc. Currently, http passive proxy mode is supported for scanning. Users can customize POC, and we also expose the POC repository on Github.
   
