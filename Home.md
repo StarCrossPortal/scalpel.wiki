@@ -208,7 +208,7 @@ If you have any false positives and other questions, you can give feedback in th
 
 2、Wechat：
 
-![公众号](picture/%E5%85%AC%E4%BC%97%E5%8F%B7.png)
+![](https://github.com/StarCrossPortal/scalpel/blob/master/picture/%E5%85%AC%E4%BC%97%E5%8F%B7.png)
 # 相关资料
 ## KCON 2022
 
