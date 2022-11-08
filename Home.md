@@ -204,7 +204,7 @@ Thank you first of all for taking the time to make scalpel easier to use👍
 
 If you have any false positives and other questions, you can give feedback in the following ways
 
-1、GitHub issue：https://github.com/StarCrossPortal/scalpel/issues
+1、GitHub issue https://github.com/StarCrossPortal/scalpel/issues
 
 2、Wechat
 
