@@ -206,7 +206,7 @@ If you have any false positives and other questions, you can give feedback in th
 
 1、GitHub issue：https://github.com/StarCrossPortal/scalpel/issues
 
-2、Wechat：
+2、Wechat
 
 ![](https://github.com/StarCrossPortal/scalpel/blob/master/picture/%E5%85%AC%E4%BC%97%E5%8F%B7.png)
 # Events
