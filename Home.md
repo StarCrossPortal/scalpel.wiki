@@ -204,13 +204,6 @@ Thank you first of all for taking the time to make scalpel easier to use👍
 
 If you have any false positives and other questions, you can give feedback in the following ways
 
-1、GitHub issue https://github.com/StarCrossPortal/scalpel/issues
+1. GitHub issue https://github.com/StarCrossPortal/scalpel/issues
 
-2、Wechat
 
-![](https://github.com/StarCrossPortal/scalpel/blob/master/picture/%E5%85%AC%E4%BC%97%E5%8F%B7.png)
-# Events
-## KCON 2022
-
-* https://mp.weixin.qq.com/s/MCtwiT93Fo9Js9ekuD-8wA
-* https://mp.weixin.qq.com/s/hwpr1dmZX6RdAAM5OkgdfQ
